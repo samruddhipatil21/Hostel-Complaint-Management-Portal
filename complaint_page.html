@@ -1,0 +1,31 @@
+<html>
+    
+    <head>
+        <title>Comlaint page</title>
+        <link rel="stylesheet" type="text/css" href="Complaint_style.css">
+    </head>
+    
+    <body>
+        <form name="frmDataEntry" action="regi.html" method="get">
+        <div class="title">
+            <h2 style="text-align: center">Register complaint</h2>
+        </div>
+        <span class="details">Category:</span>
+        <select>
+            <option>Water</option>
+            <option>Electricity</option>
+            <option>Room Allocaton</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+        <span class="details">Date of Complainte:</span>
+        <input type="text" name="txtncomplain" id="txtncomplain" placeholder="DD/MM/YYYY" maxlength="50"><br><br>
+        <span class="details">Complaint details(Max 1500 words):</span>
+        <textarea rows="10" cols="50" wrap="physical"></textarea><br><br>
+        <span class="details">Complaint related doc(if any):</span>
+        <input type="file" value="Select a file"><br><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Cancel">  
+        </form>
+    </body>
+</html>
